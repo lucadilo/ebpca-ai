@@ -1,0 +1,35 @@
+{
+  "name": "ebpca",
+  "version": "1.0.0",
+  "description": "Execution-Boundary Proofs with Cryptographic Authorization (EBP-CA)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "start:no-ebpca": "tsx src/index.ts --mode=no-ebpca",
+    "start:ebpca": "tsx src/index.ts --mode=ebpca",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lucadilo/ebpca.git"
+  },
+  "keywords": [
+    "ai-safety",
+    "agent-security",
+    "proof-carrying-authorization",
+    "sandbox",
+    "llm"
+  ]
+}
